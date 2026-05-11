@@ -14,7 +14,7 @@ This repository demonstrates how to embed Local Contexts labels in geospatial
 workflows so they persist through transformations, survive exports, and are
 checked before data is shared or used in downstream analysis.
 
-The primary shift this toolkit enables:
+The primary shift this workshop teaches:
 > From: metadata as description  
 > To: metadata as governance logic embedded in computation
 
