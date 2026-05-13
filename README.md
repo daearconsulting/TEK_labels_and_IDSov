@@ -14,9 +14,8 @@ This repository demonstrates how to embed Local Contexts labels in geospatial
 workflows so they persist through transformations, survive exports, and are
 checked before data is shared or used in downstream analysis.
 
-The primary shift this toolkit enables:
-> From: metadata as description  
-> To: metadata as governance logic embedded in computation
+This toolkit affirms the transition from metadata as description 
+to metadata as governance logic embedded in computation
 
 ## Frameworks
 This toolkit is aligned with four complementary frameworks:
@@ -106,16 +105,16 @@ derived_meta = propagate_labels(dataset_meta, derived_meta)
 |---|---|---|
 | 01 | TK/BC label concepts, `TKMetadata` object, label vocabulary | None required |
 | 02 | Attaching labels to GeoJSON fields and GeoPackage attributes | Census TIGER (downloaded) |
-| 03 | Embedding labels in GeoTIFF metadata via `rasterio` tags | Synthetic raster |
+| 03 | Embedding labels in GeoTIFF metadata via rasterio tags | Synthetic raster |
 | 04 | Label propagation through transformations; the "drop vs. keep" contrast | Synthetic |
-| 05 | Geometry-scoped authority: labels assigned by spatial overlap | Census TIGER + synthetic zones |
+| 05 | Geometry-scoped authority: labels assigned by spatial overlap | Census TIGER with synthetic zones |
 | 06 | CARE-aware validation checks before export and sharing | Synthetic |
 | 07 | Full IEEE 2890-aligned provenance chain from ingest to export | Mixed |
 
 ## About Local Contexts Labels
 Local Contexts TK and BC labels are developed by the
 [Local Contexts](https://localcontexts.org/) initiative in partnership with
-Indigenous communities globally.
+Indigenous communities globally. 
 
 **Traditional Knowledge (TK) Labels** address cultural heritage materials, including
 recordings, images, documents, and data, and allow Indigenous communities to
