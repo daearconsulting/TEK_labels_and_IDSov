@@ -3,6 +3,8 @@
 **Status:** Active development  
 **License:**  AGPL-3.0 license
 
+[![DOI](https://zenodo.org/badge/1211814979.svg)](https://doi.org/10.5281/zenodo.19892978)
+
 ## Overview
 [Local Contexts](https://localcontexts.org/) provides Traditional Knowledge (TK)
 and Biocultural (BC) labels that allow Indigenous communities to express how their
