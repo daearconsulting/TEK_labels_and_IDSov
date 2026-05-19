@@ -147,7 +147,7 @@ these frameworks is appropriate when using or extending this toolkit:
 
 - Local Contexts: https://localcontexts.org/
 - OCAP®: First Nations Information Governance Centre: https://fnigc.ca/ocap-training/
-- CARE Principles: GIDA: https://www.gida-global.org/care
+- CARE Principles: GIDA: https://www.gida-global.org
 - FAIR Principles: https://www.go-fair.org/fair-principles/
 - IEEE 2890-2025: https://standards.ieee.org/ieee/2890/10318/
 
